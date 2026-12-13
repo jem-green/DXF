@@ -13,7 +13,7 @@ namespace DXFLibrary
         private Stack<Entity> stack = new Stack<Entity>();
         #region ISectionParser Member
 
-        public void ParseGroupCode(Document doc, int groupcode, string value)
+        public void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             if (Entities.Count == 0)
             {

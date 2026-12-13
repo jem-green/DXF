@@ -12,7 +12,7 @@ namespace DXFConsole
     {
         #region Fields
 
-        static DXFLibrary.Document _dxf;
+        static DXFLibrary.DXFDocument _dxf;
         public static bool isclosing = false;
         static private HandlerRoutine ctrlCHandler;
 
@@ -119,7 +119,7 @@ namespace DXFConsole
 
             // Read in configuration
 
-            _dxf = new DXFLibrary.Document();
+            _dxf = new DXFLibrary.DXFDocument();
 
             // Read in the plot specific parameters
 

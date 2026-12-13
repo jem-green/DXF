@@ -12,9 +12,9 @@ namespace DXFLibrary
         private Block current = null;
         private bool parsingBlock = false;
         private EntityParser parser = new EntityParser();
-        private Document container;
+        private DXFDocument container;
         public static List<string> groups = new List<string>();
-        public void ParseGroupCode(Document doc, int groupcode, string value)
+        public void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             if (groupcode == 0)
             {
@@ -28,7 +28,7 @@ namespace DXFLibrary
                 if (groupcode == 0 && value == "BLOCK")
                 {
                     current = new Block();
-                    container = new Document();
+                    container = new DXFDocument();
                     parsingBlock = true;
                 }
             }

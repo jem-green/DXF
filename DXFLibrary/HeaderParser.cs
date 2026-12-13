@@ -12,7 +12,7 @@ namespace DXFLibrary
         #region ISectionParser Member
 
         PropertyInfo currentVar = null;
-        public void ParseGroupCode(Document doc, int groupcode, string value)
+        public void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             if (fields.Count == 0)
             {

@@ -18,13 +18,13 @@ namespace DXFLibrary
             get { return _currentRecord; }
         }
 
-        protected override void createRecord(Document doc)
+        protected override void createRecord(DXFDocument doc)
         {
             _currentRecord = new BlockRecord();
             doc.Tables.Blocks.Add(_currentRecord);
         }
 
-        public override void ParseGroupCode(Document doc, int groupcode, string value)
+        public override void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             base.ParseGroupCode(doc, groupcode, value);
             if (groupcode == 2)

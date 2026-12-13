@@ -20,13 +20,13 @@ namespace DXFLibrary
             get { return _record; }
         }
 
-        protected override void createRecord(Document doc)
+        protected override void createRecord(DXFDocument doc)
         {
             _record = new LayerRecord();
             doc.Tables.Layers.Add(_record);
         }
 
-        public override void ParseGroupCode(Document doc, int groupcode, string value)
+        public override void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             base.ParseGroupCode(doc, groupcode, value);
             switch (groupcode)

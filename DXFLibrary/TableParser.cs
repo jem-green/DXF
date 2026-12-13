@@ -15,7 +15,7 @@ namespace DXFLibrary
         private bool waitingtableheader = false;
         private bool ignoretable = false;
         private bool firstrecordfound = false;
-        public void ParseGroupCode(Document doc, int groupcode, string value)
+        public void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             if (tablehandlers.Count == 0)
             {
@@ -95,10 +95,10 @@ namespace DXFLibrary
     {
         protected abstract Record currentRecord { get; }
 
-        protected abstract void createRecord(Document doc);
+        protected abstract void createRecord(DXFDocument doc);
         #region ISectionParser Member
 
-        public virtual void ParseGroupCode(Document doc, int groupcode, string value)
+        public virtual void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             switch (groupcode)
             {

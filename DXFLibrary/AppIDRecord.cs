@@ -15,7 +15,7 @@ namespace DXFLibrary
     {
         #region ISectionParser Member
 
-        public override void ParseGroupCode(Document doc, int groupcode, string value)
+        public override void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             base.ParseGroupCode(doc, groupcode, value);
             switch (groupcode)
@@ -34,7 +34,7 @@ namespace DXFLibrary
             get { return _currentRecord; }
         }
 
-        protected override void createRecord(Document doc)
+        protected override void createRecord(DXFDocument doc)
         {
             _currentRecord = new AppIDRecord();
             doc.Tables.AppIDs.Add(_currentRecord);

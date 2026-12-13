@@ -10,7 +10,7 @@ namespace DXFLibrary
         private Class currentClass;
         #region ISectionParser Member
 
-        public void ParseGroupCode(Document doc, int groupcode, string value)
+        public void ParseGroupCode(DXFDocument doc, int groupcode, string value)
         {
             switch (groupcode)
             {

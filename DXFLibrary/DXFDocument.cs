@@ -8,7 +8,7 @@ using System.Globalization;
 
 namespace DXFLibrary
 {
-    public class Document
+    public class DXFDocument
     {
         #region Fields
 
@@ -21,7 +21,7 @@ namespace DXFLibrary
         #endregion
         #region Constructors
 
-        public Document()
+        public DXFDocument()
         {
 
         }
